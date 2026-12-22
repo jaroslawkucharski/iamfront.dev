@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://images.ctfassets.net/8pa5iigmevzt/7rnvs04VtcA98cUupvTK0Q/03cf5bc003eaa8a24fe331422751a1d1/ogImage.png" alt="iamfront.dev – Jarosław Kucharski, Senior Frontend Developer" />
+<a href="https://iamfront.dev">
+  <img src="https://images.ctfassets.net/8pa5iigmevzt/7rnvs04VtcA98cUupvTK0Q/03cf5bc003eaa8a24fe331422751a1d1/ogImage.png" alt="iamfront.dev – Jarosław Kucharski, Senior Frontend Developer" />
+</a>
 
 ##
 
-WEB<strong>SITE</strong>
+<br />
 
-<a href="https://iamfront.dev">`https://iamfront.dev`</a>
+[![iamfront.dev](https://img.shields.io/badge/iamfront.dev-Visit%20website-BC52EE?style=for-the-badge)](https://iamfront.dev)
 
 ##
 
