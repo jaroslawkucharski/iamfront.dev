@@ -24,7 +24,13 @@ const { locale, title, description, noindex, contactCta = true, schema } = Astro
 const { skipLink } = getDictionary(locale);
 ---
 
-<BaseLayout locale={locale} title={`${title} | ${site.name}`} description={description} noindex={noindex} schema={schema}>
+<BaseLayout
+  locale={locale}
+  title={`${title} | ${site.name}`}
+  description={description}
+  noindex={noindex}
+  schema={schema}
+>
   <SkipLink title={skipLink}>{skipLink}</SkipLink>
 
   <div class='page container' id='top'>
