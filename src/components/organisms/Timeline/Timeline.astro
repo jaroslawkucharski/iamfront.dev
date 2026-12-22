@@ -15,7 +15,7 @@ interface Props {
 const { entries, locale, ordered = true, stackLabel, projectLinkLabel } = Astro.props;
 ---
 
-<Flex as={ordered ? 'ol' : 'ul'} list gap='none' class='timeline'>
+<Flex as={ordered ? 'ol' : 'ul'} list gap='none' class='timeline' data-testid='timeline'>
   {entries.map((entry) => (
     <li class='timeline__item'>
       <TimelineEntry entry={entry} locale={locale} stackLabel={stackLabel} projectLinkLabel={projectLinkLabel} />

@@ -31,7 +31,7 @@ const newTab = ` ${externalLink.newTab}`;
 const linkTitle = `${interpolate(externalLink.title, { name })}${newTab}`;
 ---
 
-<div class:list={['timeline-entry-header', { 'timeline-entry-header--logo': hasLogo }]}>
+<div class:list={['timeline-entry-header', { 'timeline-entry-header--logo': hasLogo }]} data-testid='timeline-entry-header'>
   <TimelineEntryLogo name={name} logo={logo} icon={icon} locale={locale} class='timeline-entry-header__logo' />
 
   <Text as='h3' size='lg' weight='medium' color='default' tracking='label' class='timeline-entry-header__name'>

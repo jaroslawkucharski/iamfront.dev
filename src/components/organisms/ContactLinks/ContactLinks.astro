@@ -25,7 +25,7 @@ const profiles = [
 ];
 ---
 
-<address class:list={['contact-links', className]}>
+<address class:list={['contact-links', className]} data-testid='contact-links'>
   <Flex as='ul' list gap='2xs'>
     <li>
       <EmailLink email={person.email} locale={locale} title={contactLinks.email}>

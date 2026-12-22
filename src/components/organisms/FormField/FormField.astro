@@ -47,7 +47,7 @@ const describedBy = [errorId, counter && maxlength ? counterId : ''].filter(Bool
 const messages = interpolate(errors, { min: String(minlength ?? ''), max: String(maxlength ?? '') });
 ---
 
-<div class:list={['form-field', className]} data-form-field>
+<div class:list={['form-field', className]} data-form-field data-testid='form-field'>
   <Text as='label' for={id} size='sm' weight='medium' color='default' tracking='label'>
     {label}
   </Text>

@@ -20,7 +20,7 @@ const expandTitle = `${disclosure.expand}: ${title}`;
 const collapseTitle = `${disclosure.collapse}: ${title}`;
 ---
 
-<div class:list={['disclosure', className]} data-disclosure>
+<div class:list={['disclosure', className]} data-disclosure data-testid='disclosure'>
   <Text as='h4' size='md' weight='medium' color='default' tracking='label' class='disclosure__heading'>
     <button
       type='button'

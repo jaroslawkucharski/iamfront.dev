@@ -18,7 +18,7 @@ interface Props {
 const { entry, locale, stackLabel = '', projectLinkLabel = '' } = Astro.props;
 ---
 
-<Flex as='article' id={entry.id} gap='xs' class='timeline-entry'>
+<Flex as='article' id={entry.id} gap='xs' class='timeline-entry' data-testid='timeline-entry'>
   <TimelineEntryHeader
     name={entry.name}
     logo={entry.logo}

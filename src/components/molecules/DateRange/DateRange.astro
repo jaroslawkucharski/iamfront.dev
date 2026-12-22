@@ -28,7 +28,7 @@ const format = (iso: string) => {
 };
 ---
 
-<Text as='p' size={size} weight={weight} tracking='label' uppercase {...rest}>
+<Text as='p' size={size} weight={weight} tracking='label' uppercase data-testid='date-range'{...rest}>
   <time datetime={start}>{format(start)}</time>
 
   {' – '}

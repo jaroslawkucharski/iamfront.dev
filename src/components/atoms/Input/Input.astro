@@ -15,9 +15,9 @@ const classes = ['input', `input--${variant}`, className];
 ---
 
 {multiline ? (
-  <textarea class:list={[classes, 'input--multiline']} rows={rows} {...rest} />
+  <textarea class:list={[classes, 'input--multiline']} rows={rows} data-testid='input' data-multiline {...rest} />
 ) : (
-  <input class:list={classes} {...rest} />
+  <input class:list={classes} data-testid='input' {...rest} />
 )}
 
 <style>

@@ -19,6 +19,7 @@ const { as: Tag = 'li', variant = 'pill', tone = 'default', size = 'md', class: 
 
 <Tag
   class:list={['badge', `badge--${variant}`, `badge--tone-${tone}`, { 'badge--sm': size === 'sm' }, className]}
+  data-testid='badge'
   {...rest}
 >
   <slot />

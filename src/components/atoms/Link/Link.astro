@@ -41,6 +41,7 @@ const externalAttrs = external ? { target: '_blank', rel: keepReferrer ? 'noopen
   href={Tag === 'a' ? href : undefined}
   type={Tag === 'button' ? 'button' : undefined}
   aria-current={active ? 'page' : undefined}
+  data-testid='link'
   class:list={[
     'text',
     `text--size-${size}`,

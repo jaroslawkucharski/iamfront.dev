@@ -22,7 +22,7 @@ const headingId = `${id}-title`;
 ---
 
 {layout === 'split' ? (
-  <section id={id} aria-labelledby={headingId} class:list={['section--split', className]}>
+  <section id={id} aria-labelledby={headingId} class:list={['section--split', className]} data-testid='section'>
     <Flex gap='md' class='section__aside'>
       <Heading level={level} variant='display' id={headingId}>
         {title}
@@ -36,7 +36,7 @@ const headingId = `${id}-title`;
     </div>
   </section>
 ) : (
-  <Flex as='section' id={id} gap={gap} aria-labelledby={headingId} class={className}>
+  <Flex as='section' id={id} gap={gap} aria-labelledby={headingId} class={className} data-testid='section'>
     <Heading level={level} variant='display' id={headingId}>
       {title}
     </Heading>

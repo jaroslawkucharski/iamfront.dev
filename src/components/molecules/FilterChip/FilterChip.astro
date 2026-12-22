@@ -12,7 +12,7 @@ interface Props {
 const { value, label, count, controls } = Astro.props;
 ---
 
-<Badge as='button' type='button' aria-pressed='false' data-chip={value} aria-controls={controls}>
+<Badge as='button' type='button' aria-pressed='false' data-chip={value} aria-controls={controls} data-testid='filter-chip'>
   {label}
 
   <VisuallyHidden>{` (${count})`}</VisuallyHidden>
