@@ -1,9 +1,12 @@
 <div align="center">
 
-[![CI](https://github.com/jaroslawkucharski/iamfront.dev/actions/workflows/ci.yml/badge.svg)](https://github.com/jaroslawkucharski/iamfront.dev/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/jaroslawkucharski/iamfront.dev/graph/badge.svg)](https://codecov.io/gh/jaroslawkucharski/iamfront.dev)
-
 <img src="https://images.ctfassets.net/8pa5iigmevzt/7rnvs04VtcA98cUupvTK0Q/03cf5bc003eaa8a24fe331422751a1d1/ogImage.png" alt="iamfront.dev – Jarosław Kucharski, Senior Frontend Developer" />
+
+##
+
+WEB<strong>SITE</strong>
+
+<a href="https://iamfront.dev">`https://iamfront.dev`</a>
 
 ##
 
@@ -21,9 +24,11 @@ TECH<strong>STACK</strong>
 
 ##
 
-WEB<strong>SITE</strong>
+STA<strong>TUS</strong>
 
-<a href="https://iamfront.dev">`https://iamfront.dev`</a>
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fiamfront.dev&style=for-the-badge&logo=cloudflare&label=iamfront.dev)](https://iamfront.dev)
+[![CI](https://img.shields.io/github/actions/workflow/status/jaroslawkucharski/iamfront.dev/ci.yml?style=for-the-badge&logo=github&label=CI)](https://github.com/jaroslawkucharski/iamfront.dev/actions/workflows/ci.yml)
+[![Coverage](https://img.shields.io/codecov/c/github/jaroslawkucharski/iamfront.dev?style=for-the-badge&logo=codecov&label=Coverage)](https://codecov.io/gh/jaroslawkucharski/iamfront.dev)
 
 ##
 
@@ -31,6 +36,7 @@ UP<strong>DATES</strong>
 
 | Released    | Version     | What changed                                                        |
 | ----------- | ----------- | ------------------------------------------------------------------- |
+| **2026-12** | **`1.4.0`** | **Added unit tests with Vitest and GitHub Actions CI**              |
 | 2026-11     | `1.3.0`     | Moved projects, experience and profile content to Contentful        |
 | 2026-11     | `1.2.0`     | Moved hosting to Cloudflare Pages and the contact form to Web3Forms |
 | 2026-11     | `1.1.0`     | Rebuilt content as per-locale data files passed to components       |
