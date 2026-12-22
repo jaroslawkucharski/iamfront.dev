@@ -115,7 +115,7 @@ describe('contactForm script', () => {
     expect(body.get('subject')).toBe('Nowa wiadomość z iamfront.dev');
     expect(body.get('name')).toBe('Jan Kowalski');
     expect(body.get('topic')).toBe(fields.topic.options.client);
-    expect(navigate).toHaveBeenCalledWith(document.querySelector('[data-contact-form]')?.dataset.success);
+    expect(navigate).toHaveBeenCalledWith((document.querySelector('[data-contact-form]') as HTMLElement)?.dataset.success);
     expect(submit().hasAttribute('aria-busy')).toBe(false);
   });
 

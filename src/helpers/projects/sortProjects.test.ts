@@ -1,14 +1,17 @@
+import type { CollectionEntry } from 'astro:content';
 import { describe, expect, it } from 'vitest';
 
 import { sortProjects } from '@helpers/projects/sortProjects';
-import type { Project } from '@typings/content';
+
+type Project = CollectionEntry<'projects'>['data'];
 
 const project = (overrides: Partial<Project> = {}): Project => ({
   id: 'project',
   name: 'Project',
+  locale: 'en',
   types: ['commercial'],
   stack: [],
-  links: {},
+  links: { live: undefined, repo: undefined },
   summary: '',
   star: { situation: '', task: '', action: '', result: '' },
   gallery: [],
