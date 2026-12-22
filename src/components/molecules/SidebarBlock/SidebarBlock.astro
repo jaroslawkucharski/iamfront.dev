@@ -10,7 +10,7 @@ const { title } = Astro.props;
 ---
 
 <Flex gap='sm'>
-  <Heading level={2} variant='label' class='aside-block__title'>
+  <Heading level={2} variant='label' class='sidebar-block__title'>
     {title}
   </Heading>
 
@@ -18,7 +18,7 @@ const { title } = Astro.props;
 </Flex>
 
 <style>
-  :global(.aside-block__title) {
+  :global(.sidebar-block__title) {
     color: var(--color-text-muted);
   }
 </style>

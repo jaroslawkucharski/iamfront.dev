@@ -33,7 +33,7 @@ const [image] = project.gallery;
 ---
 
 <li
-  class:list={['media-list-item', { 'media-list-item--archived': project.archived }]}
+  class:list={['project-card', { 'project-card--archived': project.archived }]}
   data-skills={project.stack.join(',')}
 >
   {image ? (
@@ -43,14 +43,14 @@ const [image] = project.gallery;
       alt={image.alt}
       widths={[200, 400, 800]}
       sizes='(max-width: 768px) 110px, 200px'
-      class='media-list-item__thumb'
+      class='project-card__thumb'
       decoding='async'
     />
   ) : (
-    <Initials text={project.name} class='media-list-item__thumb media-list-item__thumb--empty' />
+    <Initials text={project.name} class='project-card__thumb project-card__thumb--empty' />
   )}
 
-  <Flex gap='2xs' class='media-list-item__main'>
+  <Flex gap='2xs' class='project-card__main'>
     <Text as={`h${level}`} size='md' weight='medium' color='default' tracking='label'>
       {href ? (
         <Link
@@ -61,18 +61,18 @@ const [image] = project.gallery;
           color='default'
           tracking='label'
           wrap
-          class='media-list-item__link'
+          class='project-card__link'
         >
           {project.name}
 
-          <Icon name='arrow-right' size={16} class='media-list-item__arrow' />
+          <Icon name='arrow-right' size={16} class='project-card__arrow' />
         </Link>
       ) : (
         project.name
       )}
     </Text>
 
-    <Text size='sm' color='muted' class='media-list-item__description'>
+    <Text size='sm' color='muted' class='project-card__description'>
       {project.summary}
     </Text>
 
@@ -85,13 +85,13 @@ const [image] = project.gallery;
         ]}
         variant='text'
         size='sm'
-        class='media-list-item__tech'
+        class='project-card__tech'
       />
     )}
   </Flex>
 
   {(project.start || labels.length > 0) && (
-    <Flex gap='2xs' align='end' class='media-list-item__aside'>
+    <Flex gap='2xs' align='end' class='project-card__aside'>
       {project.start && <DateRange start={project.start} end={project.end} locale={locale} />}
 
       {labels.length > 0 && <BadgeList label={labelsLabel} items={labels} />}
@@ -100,7 +100,7 @@ const [image] = project.gallery;
 </li>
 
 <style>
-  .media-list-item {
+  .project-card {
     position: relative;
     display: grid;
     grid-template-columns: var(--thumb-width) minmax(0, 1fr) auto;
@@ -111,15 +111,15 @@ const [image] = project.gallery;
     border-top: var(--border-width) solid var(--color-border-subtle);
   }
 
-  .media-list-item:last-child {
+  .project-card:last-child {
     border-bottom: var(--border-width) solid var(--color-border-subtle);
   }
 
-  .media-list-item[hidden] {
+  .project-card[hidden] {
     display: none;
   }
 
-  .media-list-item :global(.media-list-item__description) {
+  .project-card :global(.project-card__description) {
     display: -webkit-box;
     max-width: 60ch;
     -webkit-box-orient: vertical;
@@ -128,41 +128,41 @@ const [image] = project.gallery;
     overflow: hidden;
   }
 
-  .media-list-item :global(.media-list-item__main),
-  .media-list-item :global(.media-list-item__aside) {
+  .project-card :global(.project-card__main),
+  .project-card :global(.project-card__aside) {
     display: contents;
   }
 
-  .media-list-item :global(.media-list-item__main > :first-child) {
+  .project-card :global(.project-card__main > :first-child) {
     grid-column: 2;
     grid-row: 2;
   }
 
-  .media-list-item :global(.media-list-item__description) {
+  .project-card :global(.project-card__description) {
     grid-column: 2;
     grid-row: 3;
   }
 
-  .media-list-item :global(.media-list-item__tech) {
+  .project-card :global(.project-card__tech) {
     grid-column: 2;
     grid-row: 4;
     margin-top: var(--space-2xs);
   }
 
-  .media-list-item :global(.media-list-item__aside > :first-child) {
+  .project-card :global(.project-card__aside > :first-child) {
     grid-column: 3;
     grid-row: 2;
     justify-self: end;
   }
 
-  .media-list-item :global(.media-list-item__aside > :nth-child(2)) {
+  .project-card :global(.project-card__aside > :nth-child(2)) {
     grid-column: 3;
     grid-row: 3;
     justify-self: end;
     align-self: start;
   }
 
-  .media-list-item :global(.media-list-item__thumb) {
+  .project-card :global(.project-card__thumb) {
     grid-column: 1;
     grid-row: 1 / -1;
     align-self: center;
@@ -178,7 +178,7 @@ const [image] = project.gallery;
     transition: opacity var(--duration-fast) var(--ease-standard);
   }
 
-  .media-list-item--archived :global(img.media-list-item__thumb) {
+  .project-card--archived :global(img.project-card__thumb) {
     filter: grayscale(1);
     opacity: 0.6;
     transition:
@@ -186,35 +186,35 @@ const [image] = project.gallery;
       opacity var(--duration-fast) var(--ease-standard);
   }
 
-  .media-list-item--archived :global(.media-list-item__link) {
+  .project-card--archived :global(.project-card__link) {
     color: var(--color-text-muted);
   }
 
-  .media-list-item--archived:is(:hover, :focus-within) :global(img.media-list-item__thumb) {
+  .project-card--archived:is(:hover, :focus-within) :global(img.project-card__thumb) {
     filter: none;
     opacity: 1;
   }
 
-  .media-list-item--archived:is(:hover, :focus-within) :global(.media-list-item__link) {
+  .project-card--archived:is(:hover, :focus-within) :global(.project-card__link) {
     color: var(--color-text);
   }
 
-  .media-list-item :global(.media-list-item__thumb--empty) {
+  .project-card :global(.project-card__thumb--empty) {
     display: grid;
   }
 
-  .media-list-item:has(:global(.media-list-item__link)):hover :global(.media-list-item__thumb) {
+  .project-card:has(:global(.project-card__link)):hover :global(.project-card__thumb) {
     opacity: var(--opacity-pressed);
   }
 
-  .media-list-item :global(.media-list-item__link)::after {
+  .project-card :global(.project-card__link)::after {
     content: '';
     position: absolute;
     inset: 0;
   }
 
   @media (max-width: 768px) {
-    .media-list-item {
+    .project-card {
       grid-template-columns: calc(var(--thumb-width) * 0.55) minmax(0, 1fr);
       grid-template-rows: auto;
       align-content: start;
@@ -222,19 +222,19 @@ const [image] = project.gallery;
       padding-block: var(--space-sm);
     }
 
-    .media-list-item :global(.media-list-item__thumb) {
+    .project-card :global(.project-card__thumb) {
       grid-row: 1 / span 5;
       align-self: start;
       width: 100%;
     }
 
-    .media-list-item :global(.media-list-item__main > :first-child),
-    .media-list-item :global(.media-list-item__description),
-    .media-list-item :global(.media-list-item__tech) {
+    .project-card :global(.project-card__main > :first-child),
+    .project-card :global(.project-card__description),
+    .project-card :global(.project-card__tech) {
       grid-row: auto;
     }
 
-    .media-list-item :global(.media-list-item__aside > :is(:first-child, :nth-child(2))) {
+    .project-card :global(.project-card__aside > :is(:first-child, :nth-child(2))) {
       grid-column: 2;
       grid-row: auto;
       justify-self: start;

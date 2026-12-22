@@ -7,7 +7,7 @@ import type { Project } from '@typings/content';
 
 import ArrowLink from '@molecules/ArrowLink/ArrowLink.astro';
 import Section from '@molecules/Section/Section.astro';
-import ProjectList from '@organisms/ProjectList/ProjectList.astro';
+import ProjectCardList from '@organisms/ProjectCardList/ProjectCardList.astro';
 
 interface Props {
   projects: Project[];
@@ -22,7 +22,7 @@ const allLabel = `${dictionary.all} (${total})`;
 ---
 
 <Section id='projects' title={dictionary.featuredHeading}>
-  <ProjectList
+  <ProjectCardList
     projects={projects}
     locale={locale}
     label={dictionary.featuredHeading}

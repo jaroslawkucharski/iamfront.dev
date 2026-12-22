@@ -4,7 +4,7 @@ import type { Locale } from '@lib/i18n/languages';
 import type { Project } from '@typings/content';
 
 import Text from '@atoms/Text/Text.astro';
-import ArticleSection from '@molecules/ArticleSection/ArticleSection.astro';
+import ContentSection from '@molecules/ContentSection/ContentSection.astro';
 
 interface Props {
   project: Project;
@@ -23,11 +23,11 @@ const parts = (['situation', 'task', 'action', 'result'] as const).map((part) =>
 ---
 
 {parts.map((part) => (
-  <ArticleSection id={part.id} title={part.title}>
+  <ContentSection id={part.id} title={part.title}>
     <Text as='div' class='project-story__text'>
       <Fragment set:html={part.text} />
     </Text>
-  </ArticleSection>
+  </ContentSection>
 ))}
 
 <style>

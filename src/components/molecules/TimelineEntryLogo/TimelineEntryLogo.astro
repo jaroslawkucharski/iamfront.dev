@@ -30,18 +30,18 @@ const logoAlt = interpolate(getDictionary(locale).logoAlt, { name });
     sizeMobile={48}
     shape='square'
     fit='contain'
-    class:list={['entry-logo', className]}
+    class:list={['timeline-entry-logo', className]}
   />
 )}
 
 {!logo && icon && (
-  <span class:list={['entry-logo', 'entry-logo--icon', className]} aria-hidden='true'>
+  <span class:list={['timeline-entry-logo', 'timeline-entry-logo--icon', className]} aria-hidden='true'>
     <Icon name={icon} size={28} />
   </span>
 )}
 
 <style>
-  .entry-logo--icon {
+  .timeline-entry-logo--icon {
     width: var(--logo-size);
     height: var(--logo-size);
     display: grid;
@@ -52,7 +52,7 @@ const logoAlt = interpolate(getDictionary(locale).logoAlt, { name });
   }
 
   @media (max-width: 768px) {
-    .entry-logo--icon {
+    .timeline-entry-logo--icon {
       width: calc(var(--logo-size) * 0.75);
       height: calc(var(--logo-size) * 0.75);
     }

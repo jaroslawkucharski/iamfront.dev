@@ -13,7 +13,7 @@ import MediaBlock from '@atoms/MediaBlock/MediaBlock.astro';
 import Picture from '@atoms/Picture/Picture.astro';
 import BadgeList from '@molecules/BadgeList/BadgeList.astro';
 import LinkList from '@molecules/LinkList/LinkList.astro';
-import LabeledBadgeList from '@organisms/LabeledBadgeList/LabeledBadgeList.astro';
+import InlineBadgeList from '@organisms/InlineBadgeList/InlineBadgeList.astro';
 
 interface Props {
   highlights: string[];
@@ -55,7 +55,7 @@ const links = [
       <Flex gap='2xs' align='start'>
         <BadgeList label={hero.highlightsLabel} items={highlights} variant='text' />
 
-        <LabeledBadgeList label={hero.companiesLabel} items={companyBadges} underline />
+        <InlineBadgeList label={hero.companiesLabel} items={companyBadges} underline />
       </Flex>
 
       <LinkList links={links} />

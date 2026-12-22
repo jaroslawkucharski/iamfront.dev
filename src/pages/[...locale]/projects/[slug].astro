@@ -9,13 +9,13 @@ import { defaultLocale, locales } from '@lib/i18n/languages';
 
 import Text from '@atoms/Text/Text.astro';
 import ArrowLink from '@molecules/ArrowLink/ArrowLink.astro';
-import ArticleSection from '@molecules/ArticleSection/ArticleSection.astro';
+import ContentSection from '@molecules/ContentSection/ContentSection.astro';
 import Screenshot from '@molecules/Screenshot/Screenshot.astro';
 import Section from '@molecules/Section/Section.astro';
-import ArticleLayout from '@organisms/ArticleLayout/ArticleLayout.astro';
+import SidebarLayout from '@organisms/SidebarLayout/SidebarLayout.astro';
 import Gallery from '@organisms/Gallery/Gallery.astro';
 import Lightbox from '@organisms/Lightbox/Lightbox.astro';
-import ProjectAside from '@organisms/ProjectAside/ProjectAside.astro';
+import ProjectSidebar from '@organisms/ProjectSidebar/ProjectSidebar.astro';
 import ProjectStory from '@organisms/ProjectStory/ProjectStory.astro';
 import MainTemplate from '@templates/MainTemplate/MainTemplate.astro';
 
@@ -54,7 +54,7 @@ const zoom = { group: 'project', label: lightbox.open };
       {project.summary}
     </Text>
 
-    <ArticleLayout asideLabel={projects.details}>
+    <SidebarLayout asideLabel={projects.details}>
       {lead && (
         <Screenshot {...lead} sizes='(max-width: 1024px) 100vw, 860px' ratio={16 / 10} priority zoom={zoom} />
       )}
@@ -62,19 +62,19 @@ const zoom = { group: 'project', label: lightbox.open };
       <ProjectStory project={project} locale={locale} />
 
       {project.gallery.length > 0 && (
-        <ArticleSection id='gallery' title={projects.gallery}>
+        <ContentSection id='gallery' title={projects.gallery}>
           <Gallery images={project.gallery} zoom={zoom} />
-        </ArticleSection>
+        </ContentSection>
       )}
 
       {project.lighthouse && (
-        <ArticleSection id='lighthouse' title={projects.lighthouse}>
+        <ContentSection id='lighthouse' title={projects.lighthouse}>
           <Gallery images={project.lighthouse} zoom={zoom} />
-        </ArticleSection>
+        </ContentSection>
       )}
 
-      <ProjectAside project={project} stack={stack} locale={locale} slot='aside' />
-    </ArticleLayout>
+      <ProjectSidebar project={project} stack={stack} locale={locale} slot='aside' />
+    </SidebarLayout>
   </Section>
 
   {lead && <Lightbox locale={locale} />}

@@ -13,8 +13,8 @@ import { interpolate } from '@lib/i18n/interpolate';
 import type { TimelineEntry } from '@typings/content';
 
 import Section from '@molecules/Section/Section.astro';
-import AboutIntro from '@organisms/AboutIntro/AboutIntro.astro';
-import GroupedBadgeList from '@organisms/GroupedBadgeList/GroupedBadgeList.astro';
+import BioSection from '@organisms/BioSection/BioSection.astro';
+import BadgeGroupList from '@organisms/BadgeGroupList/BadgeGroupList.astro';
 import Timeline from '@organisms/Timeline/Timeline.astro';
 import MainTemplate from '@templates/MainTemplate/MainTemplate.astro';
 
@@ -56,14 +56,14 @@ const toTimeline = (entries: TimelineEntry[]) =>
 ---
 
 <MainTemplate locale={locale} title={about.meta.title} description={about.meta.description}>
-  <AboutIntro
+  <BioSection
     bio={interpolate(profile.bio, { experience: getExperienceText(locale) })}
     photo={profile.portrait}
     locale={locale}
   />
 
   <Section id='skills' title={about.skills.heading}>
-    <GroupedBadgeList groups={skillGroups} />
+    <BadgeGroupList groups={skillGroups} />
   </Section>
 
   <Section id='experience' title={about.experience.heading}>
