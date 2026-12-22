@@ -2,10 +2,10 @@
 import type { Locale } from '@lib/i18n/languages';
 
 import Flex from '@atoms/Flex/Flex.astro';
-import Entry, { type EntryData } from '@organisms/Entry/Entry.astro';
+import TimelineEntry, { type TimelineEntryData } from '@organisms/TimelineEntry/TimelineEntry.astro';
 
 interface Props {
-  entries: EntryData[];
+  entries: TimelineEntryData[];
   locale: Locale;
   ordered?: boolean;
   stackLabel?: string;
@@ -18,7 +18,7 @@ const { entries, locale, ordered = true, stackLabel, projectLinkLabel } = Astro.
 <Flex as={ordered ? 'ol' : 'ul'} list gap='none' class='timeline'>
   {entries.map((entry) => (
     <li class='timeline__item'>
-      <Entry entry={entry} locale={locale} stackLabel={stackLabel} projectLinkLabel={projectLinkLabel} />
+      <TimelineEntry entry={entry} locale={locale} stackLabel={stackLabel} projectLinkLabel={projectLinkLabel} />
     </li>
   ))}
 </Flex>

@@ -2,7 +2,7 @@
 import type { Locale } from '@lib/i18n/languages';
 import type { Project } from '@typings/content';
 
-import ProjectListItem from '@organisms/ProjectListItem/ProjectListItem.astro';
+import ProjectCard from '@organisms/ProjectCard/ProjectCard.astro';
 
 type Levels = 2 | 3 | 4;
 
@@ -20,14 +20,14 @@ interface Props {
 const { projects, locale, label, labelsLabel = '', techLabel = '', level = 3, id, class: className } = Astro.props;
 ---
 
-<ul id={id} class:list={['media-list', className]} aria-label={label}>
+<ul id={id} class:list={['project-card-list', className]} aria-label={label}>
   {projects.map((project) => (
-    <ProjectListItem project={project} locale={locale} labelsLabel={labelsLabel} techLabel={techLabel} level={level} />
+    <ProjectCard project={project} locale={locale} labelsLabel={labelsLabel} techLabel={techLabel} level={level} />
   ))}
 </ul>
 
 <style>
-  .media-list {
+  .project-card-list {
     margin: 0;
     padding: 0;
     list-style: none;

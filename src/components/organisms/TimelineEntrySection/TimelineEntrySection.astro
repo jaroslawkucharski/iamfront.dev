@@ -10,7 +10,7 @@ import BadgeList from '@molecules/BadgeList/BadgeList.astro';
 import Disclosure from '@molecules/Disclosure/Disclosure.astro';
 import BulletList from '@organisms/BulletList/BulletList.astro';
 
-export interface EntrySectionData {
+export interface TimelineEntrySectionData {
   title: string;
   items: string[];
   stack?: BadgeItem[];
@@ -19,7 +19,7 @@ export interface EntrySectionData {
 
 interface Props {
   id: string;
-  section: EntrySectionData;
+  section: TimelineEntrySectionData;
   locale: Locale;
   stackLabel?: string;
   projectLinkLabel?: string;

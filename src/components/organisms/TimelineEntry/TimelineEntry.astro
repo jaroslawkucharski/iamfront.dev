@@ -3,13 +3,13 @@ import type { Locale } from '@lib/i18n/languages';
 import type { TimelineEntry } from '@typings/content';
 
 import Flex from '@atoms/Flex/Flex.astro';
-import EntryHeader from '@organisms/EntryHeader/EntryHeader.astro';
-import EntrySection, { type EntrySectionData } from '@organisms/EntrySection/EntrySection.astro';
+import TimelineEntryHeader from '@organisms/TimelineEntryHeader/TimelineEntryHeader.astro';
+import TimelineEntrySection, { type TimelineEntrySectionData } from '@organisms/TimelineEntrySection/TimelineEntrySection.astro';
 
-export type EntryData = Omit<TimelineEntry, 'sections'> & { sections?: EntrySectionData[] };
+export type TimelineEntryData = Omit<TimelineEntry, 'sections'> & { sections?: TimelineEntrySectionData[] };
 
 interface Props {
-  entry: EntryData;
+  entry: TimelineEntryData;
   locale: Locale;
   stackLabel?: string;
   projectLinkLabel?: string;
@@ -18,8 +18,8 @@ interface Props {
 const { entry, locale, stackLabel = '', projectLinkLabel = '' } = Astro.props;
 ---
 
-<Flex as='article' id={entry.id} gap='xs' class='entry'>
-  <EntryHeader
+<Flex as='article' id={entry.id} gap='xs' class='timeline-entry'>
+  <TimelineEntryHeader
     name={entry.name}
     logo={entry.logo}
     icon={entry.icon}
@@ -32,9 +32,9 @@ const { entry, locale, stackLabel = '', projectLinkLabel = '' } = Astro.props;
   />
 
   {entry.sections && (
-    <div class='entry__sections'>
+    <div class='timeline-entry__sections'>
       {entry.sections.map((section, index) => (
-        <EntrySection
+        <TimelineEntrySection
           id={`${entry.id}-section-${index + 1}`}
           section={section}
           locale={locale}
@@ -47,17 +47,17 @@ const { entry, locale, stackLabel = '', projectLinkLabel = '' } = Astro.props;
 </Flex>
 
 <style>
-  .entry {
+  .timeline-entry {
     scroll-margin-top: var(--space-md);
   }
 
-  .entry__sections {
+  .timeline-entry__sections {
     margin-top: var(--space-xs);
     padding-inline-start: calc(var(--logo-size) + var(--space-md));
   }
 
   @media (max-width: 768px) {
-    .entry__sections {
+    .timeline-entry__sections {
       padding-inline-start: 0;
     }
   }

@@ -8,7 +8,7 @@ import type { IconName } from '@atoms/Icon/iconNames';
 import Link from '@atoms/Link/Link.astro';
 import Text from '@atoms/Text/Text.astro';
 import DateRange from '@molecules/DateRange/DateRange.astro';
-import EntryLogo from '@molecules/EntryLogo/EntryLogo.astro';
+import TimelineEntryLogo from '@molecules/TimelineEntryLogo/TimelineEntryLogo.astro';
 
 interface Props {
   name: string;
@@ -31,10 +31,10 @@ const newTab = ` ${externalLink.newTab}`;
 const linkTitle = `${interpolate(externalLink.title, { name })}${newTab}`;
 ---
 
-<div class:list={['entry-header', { 'entry-header--logo': hasLogo }]}>
-  <EntryLogo name={name} logo={logo} icon={icon} locale={locale} class='entry-header__logo' />
+<div class:list={['timeline-entry-header', { 'timeline-entry-header--logo': hasLogo }]}>
+  <TimelineEntryLogo name={name} logo={logo} icon={icon} locale={locale} class='timeline-entry-header__logo' />
 
-  <Text as='h3' size='lg' weight='medium' color='default' tracking='label' class='entry-header__name'>
+  <Text as='h3' size='lg' weight='medium' color='default' tracking='label' class='timeline-entry-header__name'>
     {url ? (
       <Link
         href={url}
@@ -55,81 +55,81 @@ const linkTitle = `${interpolate(externalLink.title, { name })}${newTab}`;
   </Text>
 
   {role && (
-    <Text size='sm' color='default' class='entry-header__role'>
+    <Text size='sm' color='default' class='timeline-entry-header__role'>
       <Fragment set:html={role} />
 
       {roleNote && <Text as='span' size='sm' color='muted'>{` (${roleNote})`}</Text>}
     </Text>
   )}
 
-  {start && <DateRange start={start} end={end} locale={locale} class='entry-header__date' />}
+  {start && <DateRange start={start} end={end} locale={locale} class='timeline-entry-header__date' />}
 </div>
 
 <style>
-  .entry-header {
+  .timeline-entry-header {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: var(--space-3xs) var(--space-md);
     align-items: center;
   }
 
-  .entry-header--logo {
+  .timeline-entry-header--logo {
     grid-template-columns: auto minmax(0, 1fr) auto;
   }
 
-  .entry-header :global(.entry-header__logo) {
+  .timeline-entry-header :global(.timeline-entry-header__logo) {
     grid-row: span 2;
     align-self: center;
   }
 
-  .entry-header :global(.entry-header__name) {
+  .timeline-entry-header :global(.timeline-entry-header__name) {
     margin: 0;
   }
 
-  .entry-header > :global(*) {
+  .timeline-entry-header > :global(*) {
     grid-column: 1;
   }
 
-  .entry-header--logo > :global(*) {
+  .timeline-entry-header--logo > :global(*) {
     grid-column: 2;
   }
 
-  .entry-header--logo > :global(.entry-header__logo) {
+  .timeline-entry-header--logo > :global(.timeline-entry-header__logo) {
     grid-column: 1;
   }
 
-  .entry-header :global(.entry-header__date) {
+  .timeline-entry-header :global(.timeline-entry-header__date) {
     grid-column: 2;
     grid-row: 1;
     align-self: center;
     white-space: nowrap;
   }
 
-  .entry-header--logo :global(.entry-header__date) {
+  .timeline-entry-header--logo :global(.timeline-entry-header__date) {
     grid-column: 3;
   }
 
   @media (max-width: 768px) {
-    .entry-header {
+    .timeline-entry-header {
       grid-template-columns: minmax(0, 1fr);
     }
 
-    .entry-header--logo {
+    .timeline-entry-header--logo {
       grid-template-columns: auto minmax(0, 1fr);
       column-gap: var(--space-sm);
     }
 
-    .entry-header :global(.entry-header__date) {
+    .timeline-entry-header :global(.timeline-entry-header__date) {
       grid-column: 1;
       grid-row: auto;
       white-space: normal;
     }
 
-    .entry-header--logo :global(.entry-header__date) {
+    .timeline-entry-header--logo :global(.timeline-entry-header__date) {
       grid-column: 2;
     }
 
-    .entry-header :global(.entry-header__logo) {
+    .timeline-entry-header :global(.timeline-entry-header__logo) {
       grid-row: span 3;
     }
   }

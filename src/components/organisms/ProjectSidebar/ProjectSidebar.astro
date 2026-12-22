@@ -6,7 +6,7 @@ import type { Project } from '@typings/content';
 
 import DescriptionList from '@atoms/DescriptionList/DescriptionList.astro';
 import Text from '@atoms/Text/Text.astro';
-import AsideBlock from '@molecules/AsideBlock/AsideBlock.astro';
+import SidebarBlock from '@molecules/SidebarBlock/SidebarBlock.astro';
 import BadgeList from '@molecules/BadgeList/BadgeList.astro';
 import DateRange from '@molecules/DateRange/DateRange.astro';
 import DescriptionItem from '@molecules/DescriptionItem/DescriptionItem.astro';
@@ -34,7 +34,7 @@ const links = [
 ];
 ---
 
-<AsideBlock title={projects.details}>
+<SidebarBlock title={projects.details}>
   <DescriptionList stacked>
     {project.start && (
       <DescriptionItem term={projects.period}>
@@ -56,10 +56,10 @@ const links = [
       </Text>
     </DescriptionItem>
   </DescriptionList>
-</AsideBlock>
+</SidebarBlock>
 
-<AsideBlock title={projects.stack}>
+<SidebarBlock title={projects.stack}>
   <BadgeList label={projects.stack} items={stack} />
-</AsideBlock>
+</SidebarBlock>
 
 {links.length > 0 && <ExternalLinkList label={projects.links} links={links} newTabLabel={newTab} />}

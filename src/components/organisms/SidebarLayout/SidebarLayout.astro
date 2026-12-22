@@ -7,33 +7,33 @@ interface Props {
 const { asideLabel, class: className } = Astro.props;
 ---
 
-<div class:list={['article-layout', className]}>
-  <div class='article-layout__main'>
+<div class:list={['sidebar-layout', className]}>
+  <div class='sidebar-layout__main'>
     <slot />
   </div>
 
-  <aside class='article-layout__aside' aria-label={asideLabel}>
-    <div class='article-layout__sticky'>
+  <aside class='sidebar-layout__aside' aria-label={asideLabel}>
+    <div class='sidebar-layout__sticky'>
       <slot name='aside' />
     </div>
   </aside>
 </div>
 
 <style>
-  .article-layout {
+  .sidebar-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) var(--aside-width);
     align-items: start;
     gap: var(--space-xl);
   }
 
-  .article-layout__main {
+  .sidebar-layout__main {
     display: grid;
     gap: var(--space-lg);
     min-width: 0;
   }
 
-  .article-layout__sticky {
+  .sidebar-layout__sticky {
     position: sticky;
     top: var(--space-md);
     display: grid;
@@ -41,16 +41,16 @@ const { asideLabel, class: className } = Astro.props;
   }
 
   @media (max-width: 1024px) {
-    .article-layout {
+    .sidebar-layout {
       grid-template-columns: minmax(0, 1fr);
       gap: var(--space-lg);
     }
 
-    .article-layout__aside {
+    .sidebar-layout__aside {
       order: -1;
     }
 
-    .article-layout__sticky {
+    .sidebar-layout__sticky {
       position: static;
     }
   }

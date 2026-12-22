@@ -8,7 +8,7 @@ import { getLocalePaths } from '@lib/i18n/getLocalePaths';
 
 import Section from '@molecules/Section/Section.astro';
 import FilterGroup from '@organisms/FilterGroup/FilterGroup.astro';
-import ProjectList from '@organisms/ProjectList/ProjectList.astro';
+import ProjectCardList from '@organisms/ProjectCardList/ProjectCardList.astro';
 import MainTemplate from '@templates/MainTemplate/MainTemplate.astro';
 
 export const getStaticPaths = getLocalePaths;
@@ -54,7 +54,7 @@ const chips = {
       emptyText={dictionary.empty}
     />
 
-    <ProjectList
+    <ProjectCardList
       id='project-list'
       projects={projects}
       locale={locale}

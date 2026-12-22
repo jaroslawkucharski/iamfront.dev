@@ -3,7 +3,9 @@
 [![CI](https://github.com/jaroslawkucharski/iamfront.dev/actions/workflows/ci.yml/badge.svg)](https://github.com/jaroslawkucharski/iamfront.dev/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/jaroslawkucharski/iamfront.dev/graph/badge.svg)](https://codecov.io/gh/jaroslawkucharski/iamfront.dev)
 
-<img src="./public/og.png" alt="iamfront.dev – Jarosław Kucharski, Senior Frontend Developer" />
+<img src="https://images.ctfassets.net/8pa5iigmevzt/7rnvs04VtcA98cUupvTK0Q/03cf5bc003eaa8a24fe331422751a1d1/ogImage.png" alt="iamfront.dev – Jarosław Kucharski, Senior Frontend Developer" />
+
+##
 
 TECH<strong>STACK</strong>
 

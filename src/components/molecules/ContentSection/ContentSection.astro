@@ -12,7 +12,7 @@ const { id, title } = Astro.props;
 const headingId = `${id}-title`;
 ---
 
-<Flex as='section' gap='sm' id={id} aria-labelledby={headingId} class='article-section'>
+<Flex as='section' gap='sm' id={id} aria-labelledby={headingId} class='content-section'>
   <Heading level={2} variant='title' id={headingId}>
     {title}
   </Heading>
@@ -21,7 +21,7 @@ const headingId = `${id}-title`;
 </Flex>
 
 <style>
-  :global(.article-section) {
+  :global(.content-section) {
     scroll-margin-top: var(--space-md);
   }
 </style>
