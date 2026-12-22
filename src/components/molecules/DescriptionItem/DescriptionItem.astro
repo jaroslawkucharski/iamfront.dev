@@ -9,11 +9,11 @@ const { term } = Astro.props;
 ---
 
 <div class='description-item'>
-  <Text as='dt' size='md' weight='medium' color='default' tracking='label'>
+  <Text as='dt' size='md' weight='medium' color='default' tracking='label' data-testid='term'>
     {term}
   </Text>
 
-  <dd class='description-item__content'>
+  <dd class='description-item__content' data-testid='description'>
     <slot />
   </dd>
 </div>

@@ -20,7 +20,7 @@ const homeHref = getRelativeLocaleUrl(locale);
 const navigationId = 'site-nav';
 ---
 
-<header class='header'>
+<header class='header' data-testid='header'>
   <Logo href={homeHref} label={nav.homeLabel} class='header__logo' />
 
   <Navigation id={navigationId} locale={locale} class='header__navigation' />

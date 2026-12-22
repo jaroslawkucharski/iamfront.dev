@@ -40,7 +40,7 @@ const isActive = (href: string) => {
 };
 ---
 
-<nav id={id} aria-label={nav.label} class:list={['navigation', className]} data-keep-open>
+<nav id={id} aria-label={nav.label} class:list={['navigation', className]} data-keep-open data-testid='navigation'>
   <ul class='navigation__list'>
     {items.map((item, index) => (
       <li style={`--i: ${index}`}>

@@ -17,7 +17,7 @@ interface Props {
 const { links, class: className } = Astro.props;
 ---
 
-<Flex as='ul' list direction='row' gap='md' class={className}>
+<Flex as='ul' list direction='row' gap='md' class={className} data-testid='link-list'>
   {links.map((link) => (
     <li>
       <Link href={link.href} title={link.title}>

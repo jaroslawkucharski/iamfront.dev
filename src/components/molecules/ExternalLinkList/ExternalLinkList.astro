@@ -17,7 +17,7 @@ interface Props {
 const { label, links, newTabLabel } = Astro.props;
 ---
 
-<Flex as='ul' list gap='xs' aria-label={label}>
+<Flex as='ul' list gap='xs' aria-label={label} data-testid='external-link-list'>
   {links.map((link) => (
     <li>
       <Link href={link.href} external keepReferrer newTabLabel={newTabLabel} title={`${link.label}${newTabLabel}`}>

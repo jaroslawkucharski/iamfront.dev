@@ -1,7 +1,7 @@
 {
   "extends": "astro/tsconfigs/strict",
   "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist"],
+  "exclude": ["dist", "coverage"],
   "compilerOptions": {
     "paths": {
       "@atoms/*": ["./src/components/atoms/*"],
@@ -13,8 +13,11 @@
       "@lib/*": ["./src/lib/*"],
       "@i18n/*": ["./src/i18n/*"],
       "@config/*": ["./src/config/*"],
+      "@data/*": ["./src/data/*"],
       "@styles/*": ["./src/styles/*"],
-      "@typings/*": ["./src/types/*"]
+      "@assets/*": ["./src/assets/*"],
+      "@typings/*": ["./src/types/*"],
+      "@tests/*": ["./tests/*"]
     },
     "moduleDetection": "force"
   }

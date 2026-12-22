@@ -7,7 +7,7 @@ interface Props {
 const { stacked = false, class: className } = Astro.props;
 ---
 
-<dl class:list={['description-list', { 'description-list--stacked': stacked }, className]}>
+<dl class:list={['description-list', { 'description-list--stacked': stacked }, className]} data-testid='description-list'>
   <slot />
 </dl>
 

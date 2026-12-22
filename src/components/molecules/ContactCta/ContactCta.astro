@@ -18,7 +18,7 @@ const { locale } = Astro.props;
 const contactCta = getDictionary(locale).contactCta;
 ---
 
-<section class='contact-cta' aria-labelledby='contact-cta-title'>
+<section class='contact-cta' aria-labelledby='contact-cta-title' data-testid='contact-cta'>
   <Flex gap='sm' align='start'>
     <Heading level={2} variant='hero' id='contact-cta-title'>
       {contactCta.heading}

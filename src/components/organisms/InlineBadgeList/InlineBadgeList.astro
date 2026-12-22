@@ -15,7 +15,7 @@ interface Props {
 const { label, items, underline = false, class: className } = Astro.props;
 ---
 
-<Flex direction='row' gap='xs' align='baseline' class={className}>
+<Flex direction='row' gap='xs' align='baseline' class={className} data-testid='inline-badge-list'>
   <Text as='span' size='md' color='muted'>
     {label}
   </Text>

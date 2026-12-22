@@ -12,7 +12,7 @@ interface Props {
 const { items, variant = 'disc', class: className } = Astro.props;
 ---
 
-<ul class:list={['bullet-list', `bullet-list--${variant}`, className]}>
+<ul class:list={['bullet-list', `bullet-list--${variant}`, className]} data-testid='bullet-list'>
   {items.map((item) => (
     <Text as='li' class='bullet-list__item'>
       <Fragment set:html={item} />

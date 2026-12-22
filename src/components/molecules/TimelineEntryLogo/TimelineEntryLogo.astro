@@ -35,7 +35,7 @@ const logoAlt = interpolate(getDictionary(locale).logoAlt, { name });
 )}
 
 {!logo && icon && (
-  <span class:list={['timeline-entry-logo', 'timeline-entry-logo--icon', className]} aria-hidden='true'>
+  <span class:list={['timeline-entry-logo', 'timeline-entry-logo--icon', className]} aria-hidden='true' data-testid='entry-logo-icon'>
     <Icon name={icon} size={28} />
   </span>
 )}

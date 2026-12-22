@@ -10,7 +10,7 @@ interface Props {
 const { label, labelId, hiddenLabel = false } = Astro.props;
 ---
 
-<div class='settings-row'>
+<div class='settings-row' data-testid='settings-row'>
   <Text as='span' size='sm' color='default' id={labelId} aria-hidden={hiddenLabel ? 'true' : undefined}>
     {label}
   </Text>

@@ -10,7 +10,7 @@ interface Props {
 const { options, class: className, ...rest } = Astro.props;
 ---
 
-<span class:list={['select', className]}>
+<span class:list={['select', className]} data-testid='select'>
   <select class='select__control' {...rest}>
     {options.map((option) => (
       <option value={option.value} selected={option.value === ''} disabled={option.value === '' ? true : undefined}>
