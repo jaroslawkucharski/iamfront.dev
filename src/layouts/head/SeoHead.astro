@@ -42,6 +42,8 @@ const schema = JSON.stringify({
 
 <meta name='description' content={description} />
 <meta name='author' content={person.name} />
+<link rel='me' href={person.github} />
+<link rel='me' href={person.linkedin} />
 {noindex ? (
   <meta name='robots' content='noindex' />
 ) : (

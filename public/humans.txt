@@ -1,0 +1,22 @@
+/* TEAM */
+Developer: Jarosław Kucharski
+Site: https://iamfront.dev
+GitHub: https://github.com/jaroslawkucharski
+LinkedIn: https://www.linkedin.com/in/jarosław-kucharski/
+Location: Silesia, Poland
+
+/* STACK */
+Framework: Astro
+Language: TypeScript
+Styles: CSS
+CMS: Contentful
+Hosting: Cloudflare Pages
+Forms: Web3Forms
+Testing: Vitest
+Package manager: pnpm
+
+/* SITE */
+Last update: 2026-12
+Standards: HTML5, CSS, TypeScript
+Languages: English, Polish
+IDE: Visual Studio Code
