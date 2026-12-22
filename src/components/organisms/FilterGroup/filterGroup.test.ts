@@ -6,7 +6,7 @@ import '@organisms/FilterGroup/filterGroup';
 
 const countForms = JSON.stringify({ one: '{count} project', other: '{count} projects' });
 
-const buildFilterGroup = (initialSearch = '') => {
+const buildFilterGroup = () => {
   document.body.innerHTML = `
     <div
       data-filter-group
