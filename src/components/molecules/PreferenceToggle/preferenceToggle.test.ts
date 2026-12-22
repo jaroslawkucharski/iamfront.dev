@@ -65,6 +65,15 @@ describe('preferenceToggle script', () => {
     expect(document.documentElement.dataset.theme).toBe('dark');
   });
 
+  it('re-syncs when system color scheme changes', () => {
+    document.documentElement.dataset.theme = 'dark';
+    pageLoad();
+
+    window.matchMedia('(prefers-color-scheme: dark)').dispatchEvent(new Event('change'));
+
+    expect(toggle('theme').getAttribute('aria-checked')).toBe('true');
+  });
+
   it('syncs toggles on the next page before the swap', async () => {
     const newDocument = createDocument(await renderToString(SettingsList, options));
 

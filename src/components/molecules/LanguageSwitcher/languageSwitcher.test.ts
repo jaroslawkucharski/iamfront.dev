@@ -40,6 +40,15 @@ describe('languageSwitcher script', () => {
     });
   });
 
+  it('navigates immediately when switch has no knob animation', async () => {
+    switchLink().querySelector('.switch__knob')?.remove();
+    switchLink().click();
+
+    await new Promise((resolve) => setTimeout(resolve, 0));
+
+    expect(navigate).toHaveBeenCalledTimes(1);
+  });
+
   it('lets the browser open a new tab', () => {
     switchLink().dispatchEvent(new MouseEvent('click', { metaKey: true, bubbles: true, cancelable: true }));
 
