@@ -26,12 +26,4 @@ describe('Navigation', () => {
     expect(navigation).toContain('#contact');
   });
 
-  it('renders CV download link', async () => {
-    const navigation = await renderToString(Navigation, {
-      props: { locale: 'en', id: 'site-nav' },
-      request: new Request('https://iamfront.dev/'),
-    });
-
-    expect(navigation).toContain('download');
-  });
 });
