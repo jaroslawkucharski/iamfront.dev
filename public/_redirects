@@ -1,2 +1,5 @@
 # Unknown Polish URLs get the Polish 404 page (status stays 404)
 /pl/*  /pl/404/  404
+
+# Unknown English URLs get the English 404 page (status stays 404)
+/*  /404/  404
