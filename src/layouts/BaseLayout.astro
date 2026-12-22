@@ -13,9 +13,10 @@ interface Props {
   title: string;
   description: string;
   noindex?: boolean;
+  schema?: object;
 }
 
-const { locale, title, description, noindex } = Astro.props;
+const { locale, title, description, noindex, schema } = Astro.props;
 ---
 
 <!doctype html>
@@ -37,6 +38,8 @@ const { locale, title, description, noindex } = Astro.props;
     <link rel='icon' href='/favicon.svg' type='image/svg+xml' />
     <link rel='apple-touch-icon' href='/apple-touch-icon.png' />
     <link rel='manifest' href='/manifest.webmanifest' />
+
+    {schema && <script type='application/ld+json' set:html={JSON.stringify(schema)} />}
 
     <ClientRouter />
   </head>

@@ -42,9 +42,29 @@ const { projects, lightbox } = getDictionary(locale);
 
 const [lead] = project.gallery;
 const zoom = { group: 'project', label: lightbox.open };
+
+const siteUrl = new URL('https://iamfront.dev');
+const projectUrl = new URL(Astro.url.pathname, siteUrl).href;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  name: project.name,
+  description: project.summary,
+  url: projectUrl,
+  author: {
+    '@type': 'Person',
+    name: 'Jarosław Kucharski',
+    url: siteUrl.href,
+  },
+  ...(project.start && { dateCreated: project.start }),
+  ...(project.end && { dateModified: project.end }),
+  ...(project.links.live && { sameAs: project.links.live }),
+  ...(project.stack.length > 0 && { keywords: project.stack.join(', ') }),
+};
 ---
 
-<MainTemplate locale={locale} title={project.name} description={project.summary}>
+<MainTemplate locale={locale} title={project.name} description={project.summary} schema={schema}>
   <ArrowLink href={getRelativeLocaleUrl(locale, 'projects/')} title={projects.back} direction='back'>
     {projects.back}
   </ArrowLink>
