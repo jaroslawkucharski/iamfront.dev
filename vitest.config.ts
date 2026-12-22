@@ -20,8 +20,6 @@ export default getViteConfig({
         'src/helpers/projects/**',
         'src/helpers/skills/**',
         'src/helpers/files/getCvLink.ts',
-        'src/components/molecules/LanguageSwitcher/languageSwitcher.ts',
-        'src/components/molecules/PreferenceToggle/preferenceToggle.ts',
         'src/components/organisms/FilterGroup/**',
         'src/components/organisms/Lightbox/**',
         'src/pages/**',
