@@ -1,6 +1,5 @@
-import { describe, expect, it } from 'vitest';
-
 import { renderToString } from '@tests/utils/render';
+import { describe, expect, it } from 'vitest';
 
 import LinkList from '@molecules/LinkList/LinkList.astro';
 

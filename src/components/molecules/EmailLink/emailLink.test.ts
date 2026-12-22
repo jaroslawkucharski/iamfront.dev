@@ -1,8 +1,8 @@
+import { mount } from '@tests/utils/render';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 import { person } from '@config/site';
 import { getDictionary } from '@lib/i18n/getDictionary';
-import { mount } from '@tests/utils/render';
 
 import ContactLinks from '@organisms/ContactLinks/ContactLinks.astro';
 

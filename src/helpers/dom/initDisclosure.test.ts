@@ -1,8 +1,8 @@
+import { renderToString } from '@tests/utils/render';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { initDisclosure } from '@helpers/dom/initDisclosure';
 import { getDictionary } from '@lib/i18n/getDictionary';
-import { renderToString } from '@tests/utils/render';
 
 import Footer from '@organisms/Footer/Footer.astro';
 import SettingsMenu from '@organisms/SettingsMenu/SettingsMenu.astro';

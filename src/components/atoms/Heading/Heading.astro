@@ -15,7 +15,7 @@ const { level = 2, variant = 'display', id, class: className, ...rest } = Astro.
 const Tag = `h${level}` as const;
 ---
 
-<Tag id={id} class:list={['heading', `heading--${variant}`, className]} data-testid='heading'{...rest}>
+<Tag id={id} class:list={['heading', `heading--${variant}`, className]} data-testid='heading' {...rest}>
   <slot />
 </Tag>
 

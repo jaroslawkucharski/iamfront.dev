@@ -1,6 +1,5 @@
-import { beforeEach, describe, expect, it } from 'vitest';
-
 import { pageLoad } from '@tests/utils/events';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 import '@organisms/Lightbox/lightbox';
 

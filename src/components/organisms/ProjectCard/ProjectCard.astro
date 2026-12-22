@@ -32,10 +32,7 @@ const labels = project.archived ? [projects.archived] : [];
 const [image] = project.gallery;
 ---
 
-<li
-  class:list={['project-card', { 'project-card--archived': project.archived }]}
-  data-skills={project.stack.join(',')}
->
+<li class:list={['project-card', { 'project-card--archived': project.archived }]} data-skills={project.stack.join(',')}>
   {image ? (
     <Picture
       src={image.src}

@@ -1,6 +1,5 @@
-import { describe, expect, it } from 'vitest';
-
 import { renderToString } from '@tests/utils/render';
+import { describe, expect, it } from 'vitest';
 
 import Badge from '@atoms/Badge/Badge.astro';
 
@@ -12,7 +11,10 @@ describe('Badge', () => {
   });
 
   it('renders as a custom tag', async () => {
-    const badge = await renderToString(Badge, { props: { as: 'button', type: 'button' }, slots: { default: 'Filter' } });
+    const badge = await renderToString(Badge, {
+      props: { as: 'button', type: 'button' },
+      slots: { default: 'Filter' },
+    });
 
     expect(badge).toContain('data-testid="badge"');
     expect(badge).toContain('type="button"');

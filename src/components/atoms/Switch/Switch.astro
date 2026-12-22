@@ -16,7 +16,7 @@ const attrs = href
   : ({ type: 'button', role: 'switch', 'aria-checked': state, 'aria-label': label } as const);
 ---
 
-<Tag title={label} class:list={['switch', className]} data-testid='switch'{...attrs} {...rest}>
+<Tag title={label} class:list={['switch', className]} data-testid='switch' {...attrs} {...rest}>
   <span class='switch__track' aria-hidden='true'>
     <span class='switch__icon switch__icon--on'>
       <slot name='on' />

@@ -12,11 +12,11 @@ import ArrowLink from '@molecules/ArrowLink/ArrowLink.astro';
 import ContentSection from '@molecules/ContentSection/ContentSection.astro';
 import Screenshot from '@molecules/Screenshot/Screenshot.astro';
 import Section from '@molecules/Section/Section.astro';
-import SidebarLayout from '@organisms/SidebarLayout/SidebarLayout.astro';
 import Gallery from '@organisms/Gallery/Gallery.astro';
 import Lightbox from '@organisms/Lightbox/Lightbox.astro';
 import ProjectSidebar from '@organisms/ProjectSidebar/ProjectSidebar.astro';
 import ProjectStory from '@organisms/ProjectStory/ProjectStory.astro';
+import SidebarLayout from '@organisms/SidebarLayout/SidebarLayout.astro';
 import MainTemplate from '@templates/MainTemplate/MainTemplate.astro';
 
 export const getStaticPaths = async () => {
@@ -55,9 +55,7 @@ const zoom = { group: 'project', label: lightbox.open };
     </Text>
 
     <SidebarLayout asideLabel={projects.details}>
-      {lead && (
-        <Screenshot {...lead} sizes='(max-width: 1024px) 100vw, 860px' ratio={16 / 10} priority zoom={zoom} />
-      )}
+      {lead && <Screenshot {...lead} sizes='(max-width: 1024px) 100vw, 860px' ratio={16 / 10} priority zoom={zoom} />}
 
       <ProjectStory project={project} locale={locale} />
 

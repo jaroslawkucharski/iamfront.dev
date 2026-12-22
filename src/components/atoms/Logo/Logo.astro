@@ -10,7 +10,14 @@ const { label = 'iamfront.dev', href, class: className, ...rest } = Astro.props;
 
 const Wrapper = href ? 'a' : Fragment;
 const linkProps = href
-  ? { href, 'aria-label': label, title: label, class: ['logo-link', className].filter(Boolean).join(' '), 'data-testid': 'logo-link', ...rest }
+  ? {
+      href,
+      'aria-label': label,
+      title: label,
+      class: ['logo-link', className].filter(Boolean).join(' '),
+      'data-testid': 'logo-link',
+      ...rest,
+    }
   : {};
 
 const svgProps = href ? {} : rest;

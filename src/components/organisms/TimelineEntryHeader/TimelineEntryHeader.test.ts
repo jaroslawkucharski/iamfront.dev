@@ -1,6 +1,5 @@
-import { describe, expect, it } from 'vitest';
-
 import { renderToString } from '@tests/utils/render';
+import { describe, expect, it } from 'vitest';
 
 import TimelineEntryHeader from '@organisms/TimelineEntryHeader/TimelineEntryHeader.astro';
 

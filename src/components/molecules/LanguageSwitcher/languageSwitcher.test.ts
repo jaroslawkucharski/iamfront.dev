@@ -1,9 +1,9 @@
 import { navigate } from 'astro:transitions/client';
+import { beforeSwap, createDocument, pageLoad } from '@tests/utils/events';
+import { mount } from '@tests/utils/render';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { languages } from '@lib/i18n/languages';
-import { beforeSwap, createDocument, pageLoad } from '@tests/utils/events';
-import { mount } from '@tests/utils/render';
 
 import SettingsMenu from '@organisms/SettingsMenu/SettingsMenu.astro';
 

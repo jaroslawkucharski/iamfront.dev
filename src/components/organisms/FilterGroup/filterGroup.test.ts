@@ -1,6 +1,5 @@
-import { beforeEach, describe, expect, it } from 'vitest';
-
 import { pageLoad } from '@tests/utils/events';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 import '@organisms/FilterGroup/filterGroup';
 
@@ -94,7 +93,9 @@ describe('filterGroup script', () => {
 
     document.querySelector<HTMLButtonElement>('[data-chip="react"]')!.click();
 
-    expect(document.querySelector<HTMLButtonElement>('[data-chip="react"]')!.getAttribute('aria-pressed')).toBe('false');
+    expect(document.querySelector<HTMLButtonElement>('[data-chip="react"]')!.getAttribute('aria-pressed')).toBe(
+      'false',
+    );
     expect(item(1).hidden).toBe(false);
   });
 

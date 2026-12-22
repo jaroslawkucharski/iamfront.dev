@@ -1,7 +1,7 @@
+import { renderToString } from '@tests/utils/render';
 import { describe, expect, it } from 'vitest';
 
 import { person } from '@config/site';
-import { renderToString } from '@tests/utils/render';
 
 import Footer from '@organisms/Footer/Footer.astro';
 

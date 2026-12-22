@@ -1,6 +1,5 @@
-import { describe, expect, it } from 'vitest';
-
 import { renderToString } from '@tests/utils/render';
+import { describe, expect, it } from 'vitest';
 
 import FormField from '@organisms/FormField/FormField.astro';
 
@@ -29,7 +28,10 @@ describe('FormField', () => {
   });
 
   it('renders a select when options are given', async () => {
-    const options = [{ value: '', label: 'Pick one' }, { value: 'a', label: 'Option A' }];
+    const options = [
+      { value: '', label: 'Pick one' },
+      { value: 'a', label: 'Option A' },
+    ];
 
     const formField = await renderToString(FormField, {
       props: { id: 'topic', name: 'topic', label: 'Topic', options, errors },

@@ -4,8 +4,8 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 
 import { person } from '@config/site';
 import { getLocalizedCollection } from '@helpers/content/getLocalizedCollection';
-import { sortProjects } from '@helpers/projects/sortProjects';
 import { getExperienceText } from '@helpers/experience/getExperienceText';
+import { sortProjects } from '@helpers/projects/sortProjects';
 import { getSkillBadges } from '@helpers/skills/getSkillBadges';
 import { getDictionary } from '@lib/i18n/getDictionary';
 import { getLocalePaths } from '@lib/i18n/getLocalePaths';
@@ -13,8 +13,8 @@ import { interpolate } from '@lib/i18n/interpolate';
 import type { TimelineEntry } from '@typings/content';
 
 import Section from '@molecules/Section/Section.astro';
-import BioSection from '@organisms/BioSection/BioSection.astro';
 import BadgeGroupList from '@organisms/BadgeGroupList/BadgeGroupList.astro';
+import BioSection from '@organisms/BioSection/BioSection.astro';
 import Timeline from '@organisms/Timeline/Timeline.astro';
 import MainTemplate from '@templates/MainTemplate/MainTemplate.astro';
 

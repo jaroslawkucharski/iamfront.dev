@@ -4,7 +4,9 @@ import type { TimelineEntry } from '@typings/content';
 
 import Flex from '@atoms/Flex/Flex.astro';
 import TimelineEntryHeader from '@organisms/TimelineEntryHeader/TimelineEntryHeader.astro';
-import TimelineEntrySection, { type TimelineEntrySectionData } from '@organisms/TimelineEntrySection/TimelineEntrySection.astro';
+import TimelineEntrySection, {
+  type TimelineEntrySectionData,
+} from '@organisms/TimelineEntrySection/TimelineEntrySection.astro';
 
 export type TimelineEntryData = Omit<TimelineEntry, 'sections'> & { sections?: TimelineEntrySectionData[] };
 

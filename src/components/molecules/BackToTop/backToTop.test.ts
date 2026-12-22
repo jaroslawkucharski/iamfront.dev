@@ -1,8 +1,8 @@
+import { pageLoad } from '@tests/utils/events';
+import { mount } from '@tests/utils/render';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 import { getDictionary } from '@lib/i18n/getDictionary';
-import { pageLoad } from '@tests/utils/events';
-import { mount } from '@tests/utils/render';
 
 import Footer from '@organisms/Footer/Footer.astro';
 

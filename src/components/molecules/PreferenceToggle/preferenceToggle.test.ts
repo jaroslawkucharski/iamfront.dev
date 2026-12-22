@@ -1,8 +1,8 @@
+import { beforeSwap, createDocument, pageLoad } from '@tests/utils/events';
+import { mount, renderToString } from '@tests/utils/render';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { getDictionary } from '@lib/i18n/getDictionary';
-import { beforeSwap, createDocument, pageLoad } from '@tests/utils/events';
-import { mount, renderToString } from '@tests/utils/render';
 
 import SettingsList from '@organisms/SettingsList/SettingsList.astro';
 

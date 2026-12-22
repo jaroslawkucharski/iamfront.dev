@@ -32,7 +32,15 @@ const list: BadgeItem[] = (
 ).map((item) => (typeof item === 'string' ? { label: item } : item));
 ---
 
-<Flex as='ul' list direction='row' gap={variant === 'pill' ? '2xs' : 'none'} aria-label={label} class={className} data-testid='badge-list'>
+<Flex
+  as='ul'
+  list
+  direction='row'
+  gap={variant === 'pill' ? '2xs' : 'none'}
+  aria-label={label}
+  class={className}
+  data-testid='badge-list'
+>
   {list.map((item) => (
     <Badge variant={variant} size={size} tone={item.muted ? 'muted' : 'default'}>
       {item.href ? (

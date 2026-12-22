@@ -1,10 +1,10 @@
 import { navigate } from 'astro:transitions/client';
+import { pageLoad } from '@tests/utils/events';
+import { mount } from '@tests/utils/render';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { getDictionary } from '@lib/i18n/getDictionary';
 import { interpolate } from '@lib/i18n/interpolate';
-import { pageLoad } from '@tests/utils/events';
-import { mount } from '@tests/utils/render';
 
 import ContactForm from '@organisms/ContactForm/ContactForm.astro';
 
@@ -115,7 +115,9 @@ describe('contactForm script', () => {
     expect(body.get('subject')).toBe('Nowa wiadomość z iamfront.dev');
     expect(body.get('name')).toBe('Jan Kowalski');
     expect(body.get('topic')).toBe(fields.topic.options.client);
-    expect(navigate).toHaveBeenCalledWith((document.querySelector('[data-contact-form]') as HTMLElement)?.dataset.success);
+    expect(navigate).toHaveBeenCalledWith(
+      (document.querySelector('[data-contact-form]') as HTMLElement)?.dataset.success,
+    );
     expect(submit().hasAttribute('aria-busy')).toBe(false);
   });
 
