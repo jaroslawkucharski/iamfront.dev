@@ -8,7 +8,7 @@ export default defineConfig({
   image: { domains: ['images.ctfassets.net'] },
   env: {
     schema: {
-      CONTENTFUL_DELIVERY_TOKEN: envField.string({ context: 'server', access: 'secret' }),
+      CONTENTFUL_ACCESS_TOKEN: envField.string({ context: 'server', access: 'secret' }),
     },
   },
   i18n: {
